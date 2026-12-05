@@ -66,22 +66,6 @@ Desenvolvido em **C/C++ (Arduino IDE — ESP32 Core v3.x)** com arquitetura não
    * **SSID:** `Estacao_Analise_ESP32`
 2. Abra o navegador do celular ou computador e acesse:
    * **Endereço IP:** `http://192.168.4.1`
-
----
-
-## 📂 Estrutura Sugerida do Repositório
-
-```text
-├── firmware/
-│   └── estacao_analise_esp32.ino    # Código-fonte principal (C/C++ para ESP32)
-├── docs/
-│   └── Guia_de_Montagem.pdf         # Manual ilustrado de montagem e calibração
-├── hardware/
-│   ├── diagrama_eletrico.png        # Esquema de interligação (Pinout e barramentos)
-│   └── modelos_3d/                  # Arquivos STL para impactadores e suportes
-└── README.md
-```
-
 ---
 
 ## 🗺️ Roadmap do Projeto
