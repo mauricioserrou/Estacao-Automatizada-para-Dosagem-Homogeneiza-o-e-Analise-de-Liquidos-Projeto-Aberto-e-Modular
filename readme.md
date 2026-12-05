@@ -82,6 +82,7 @@ Desenvolvido em **C/C++ (Arduino IDE — ESP32 Core v3.x)** com arquitetura não
 * **Orientação e Responsáveis Técnicos:** Profª Dra. Maria Lúcia Pereira da Silva e Prof. Me. Gabriel Filgueira
 * **Título do Projeto de Extensão:** *Ensino de Físico-Química: Uso de Micro e Mini Reatores para Compreensão de Cinética Química e Mecânica de Fluidos*
 * **Autores**
+  
 **Maurício Santana Serrou**
   RA: 21252611001
 **Matheus henrique laurindo nogueira** RA:21252611022
